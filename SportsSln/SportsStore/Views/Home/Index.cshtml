@@ -1,0 +1,23 @@
+﻿@model ProductsListViewModel
+
+<div class="row">
+    @foreach (var p in Model.Products)
+    {
+        <div class="col-md-4 mb-4">
+            <!-- Use Partial View -->
+            <partial name="ProductSummary" model="p" />
+        </div>
+    }
+</div>
+
+<!-- Pagination navigation using Bootstrap -->
+<nav aria-label="Page navigation" class="mt-4">
+    <ul class="pagination justify-content-center">
+        @for (int i = 1; i <= Model.PagingInfo.TotalPages; i++)
+        {
+            <li class="page-item @(i == Model.PagingInfo.CurrentPage ? "active" : "")">
+                <a class="page-link" href="/Home/Index?productPage=@i">@i</a>
+            </li>
+        }
+    </ul>
+</nav>

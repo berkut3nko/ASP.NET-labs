@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Lab Info";
+}
+
+<h2>Інформація про лабораторну роботу</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Номер роботи</th>
+        <td>@ViewBag.LabNumber</td>
+    </tr>
+    <tr>
+        <th>Тема</th>
+        <td>@ViewBag.Theme</td>
+    </tr>
+    <tr>
+        <th>Мета</th>
+        <td>@ViewBag.Goal</td>
+    </tr>
+    <tr>
+        <th>Виконавець</th>
+        <td>@ViewBag.StudentName</td>
+    </tr>
+</table>
